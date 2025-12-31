@@ -1,0 +1,24 @@
+- name: playbook1
+  hosts: localhost 
+  tasks:
+  - name: task1
+    ansible.builtin.debug:
+      msg: "This is playbook 1, task 1"
+  - name: task2
+    ansible.builtin.debug:
+      msg: "This is playbook 1, task 2"
+  tags:
+    - playbook1_tag
+
+- name: playbook2
+  hosts: localhost 
+  tasks:
+  - name: task1
+    ansible.builtin.debug:
+      msg: "This is playbook 2, task 1"
+  - name: task2
+    ansible.builtin.debug:
+      msg: "This is playbook 2, task 2"
+  tags:
+    - playbook2_tag
+
